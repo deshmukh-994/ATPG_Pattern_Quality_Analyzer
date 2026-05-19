@@ -1,0 +1,13 @@
+fault_id,fault_model,site,status,criticality
+F001,stuck-at,U_CORE/u1/A,detected,high
+F002,stuck-at,U_CORE/u1/Z,detected,medium
+F003,transition,U_CORE/u2/A,detected,medium
+F004,transition,U_CORE/u2/Z,detected,high
+F005,bridging,U_CORE/u3/N1,detected,low
+F006,bridging,U_CORE/u3/N2,detected,low
+F007,path-delay,U_CORE/u4/P1,detected,medium
+F008,path-delay,U_CORE/u4/P2,detected,medium
+F009,stuck-at,U_CORE/u5/A,detected,low
+F010,transition,U_CORE/u5/Z,detected,medium
+F011,stuck-at,U_CORE/u6/A,undetected,medium
+F012,transition,U_CORE/u7/Z,detected,high

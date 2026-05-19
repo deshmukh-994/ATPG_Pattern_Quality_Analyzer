@@ -1,0 +1,70 @@
+{
+  "total_patterns": 10,
+  "recommended_pruned_patterns": 5,
+  "recommended_retained_patterns": 5,
+  "total_faults_in_scope": 11,
+  "covered_faults": 11,
+  "uncovered_faults": 0,
+  "coverage": 1.0,
+  "average_redundancy_ratio": 0.583333,
+  "fault_model_breakdown": {
+    "bridging": {
+      "total": 2,
+      "covered": 2,
+      "coverage": 1.0
+    },
+    "path-delay": {
+      "total": 2,
+      "covered": 2,
+      "coverage": 1.0
+    },
+    "stuck-at": {
+      "total": 3,
+      "covered": 3,
+      "coverage": 1.0
+    },
+    "transition": {
+      "total": 4,
+      "covered": 4,
+      "coverage": 1.0
+    }
+  },
+  "top_prune_candidates": [
+    {
+      "pattern_id": "P010",
+      "vector_id": "V010",
+      "covered_faults": 1,
+      "new_faults": 0,
+      "redundancy_ratio": 1.0
+    },
+    {
+      "pattern_id": "P006",
+      "vector_id": "V006",
+      "covered_faults": 2,
+      "new_faults": 0,
+      "redundancy_ratio": 1.0
+    },
+    {
+      "pattern_id": "P003",
+      "vector_id": "V003",
+      "covered_faults": 3,
+      "new_faults": 0,
+      "redundancy_ratio": 1.0
+    },
+    {
+      "pattern_id": "P009",
+      "vector_id": "V009",
+      "covered_faults": 3,
+      "new_faults": 0,
+      "redundancy_ratio": 1.0
+    },
+    {
+      "pattern_id": "P004",
+      "vector_id": "V004",
+      "covered_faults": 2,
+      "new_faults": 1,
+      "redundancy_ratio": 0.5
+    }
+  ],
+  "uncovered_fault_ids": []
+}
